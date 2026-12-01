@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" role="img" aria-labelledby="title">
+  <title id="title">KIF Agent</title>
+  <g transform="translate(24 34) scale(1.06)">
+    <path d="M22 18h20v37l2 4-2 4v47H22V18Z" fill="#F3F4F8"/>
+    <path d="M46 55h10l29-37h24L71 58l-25 2V55Z" fill="#8B7CFF"/>
+    <path d="M53 65h17l38 45H83L53 72V65Z" fill="#F3F4F8"/>
+    <path d="M57 59h8v10h-8z" fill="#65D9E8"/>
+    <circle cx="102" cy="30" r="4" fill="#65D9E8"/>
+  </g>
+  <g fill="#F0F1F5" font-family="'Bricolage Grotesque','Segoe UI',sans-serif">
+    <text x="196" y="113" font-size="76" font-weight="650" letter-spacing="2">KIF</text>
+    <text x="200" y="148" fill="#A2A7B4" font-size="17" font-weight="560" letter-spacing="9">AGENT</text>
+  </g>
+</svg>

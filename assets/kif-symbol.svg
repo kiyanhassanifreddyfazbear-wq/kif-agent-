@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">KIF Agent symbol</title>
+  <path d="M22 18h20v37l2 4-2 4v47H22V18Z" fill="#F3F4F8"/>
+  <path d="M46 55h10l29-37h24L71 58l-25 2V55Z" fill="#8B7CFF"/>
+  <path d="M53 65h17l38 45H83L53 72V65Z" fill="#F3F4F8"/>
+  <path d="M57 59h8v10h-8z" fill="#65D9E8"/>
+  <circle cx="102" cy="30" r="4" fill="#65D9E8"/>
+</svg>

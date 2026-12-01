@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KIF Agent: a harness for avatars, security testing, reading and workflows</title>
+<meta name="description" content="KIF Agent is an agent harness with avatars, cybersecurity testing, AI reading and agent workflows.">
+<meta name="theme-color" content="#0B0C10">
+<link rel="icon" href="assets/kif-app-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="nav">
+  <a href="#top" aria-label="KIF Agent home"><img src="assets/kif-logo.svg" alt="KIF Agent" height="34"></a>
+  <nav aria-label="Main"><a href="#capabilities">Capabilities</a><a href="#workflow">Workflow</a><a href="#access">Access</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="copy">
+    <h1>A harness for agents that do real work.</h1>
+    <p>KIF gives an agent an avatar to talk through, security checks to run, documents to read, and a workflow that ties it together and keeps a record of every step.</p>
+    <div class="actions"><a class="btn primary dl" href="downloads/KIF-Agent-Setup-0_2_4.exe" download><svg class="wi" viewBox="0 0 88 88" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M0 12.4 35.7 7.6V42H0zM40 6.9 88 0v42H40zM0 46h35.7v34.4L0 75.6zM40 46h48v42l-48-6.8z"/></svg>Download for Windows</a><a class="btn" href="#access">Request access</a><a class="btn" href="#workflow">Watch a run</a></div><p class="meta">Windows version 0.2.4, 247.2 MB.</p><details class="sum"><summary>Verify the download</summary><code>SHA-256 a6cce6f22920a2183804438a787cbf57d51be6e00a27dbcf305891c8f02b5f10</code></details>
+  </div>
+  <figure class="stage">
+    <canvas id="kif3d" role="img" aria-label="The KIF symbol as a 3D model drawn in text characters. It turns to follow your cursor."></canvas>
+    <figcaption id="readout">move your cursor over the symbol</figcaption>
+  </figure>
+</section>
+
+<div class="rule" data-p="+---" aria-hidden="true"></div>
+
+<section id="capabilities">
+  <h2>Four things KIF does</h2>
+  <p class="lede">Each one works alone. Together they run as a single agent.</p>
+  <div class="grid">
+    <article class="box"><pre class="art" aria-hidden="true"> .----.
+| o  o |
+|  --  |
+ '----'</pre><h3>Avatars</h3><p>Give an agent a face and a voice. The avatar carries the conversation while the agent works behind it.</p></article>
+    <article class="box"><pre class="art" aria-hidden="true"> .------.
+ | [ok] |
+ \  ||  /
+  '-..-'</pre><h3>Cybersecurity testing</h3><p>Point KIF at systems you own. Agents scope the work, run the checks and write up each finding with its evidence.</p></article>
+    <article class="box"><pre class="art" aria-hidden="true"> .-------.
+ | ===== |
+ | ==    |
+ | ===== |</pre><h3>AI reading</h3><p>Feed it PDFs, repositories, logs and tickets. KIF reads them and shows where each answer came from.</p></article>
+    <article class="box"><pre class="art" aria-hidden="true">[a]--[b]
+       |
+[c]--[d]</pre><h3>Agent workflows</h3><p>Chain agents into runs you can repeat. Add approvals, retries and a trace of what happened.</p></article>
+  </div>
+</section>
+
+<div class="rule" data-p="= " aria-hidden="true"></div>
+
+<section id="workflow">
+  <h2>One run, start to finish</h2>
+  <p class="lede">A sample trace from a staging audit. Every line is something you can inspect later.</p>
+  <div class="term" id="trace" role="img" aria-label="Sample KIF workflow trace">
+    <span class="ln"><b class="tag">$</b> kif run audit-staging.flow</span>
+    <span class="ln"><b class="tag">reader</b>   parsed 14 documents and 2 repositories</span>
+    <span class="ln"><b class="tag">planner</b>  scope set to staging.example.com (owned)</span>
+    <span class="ln"><b class="tag">tester</b>   12 checks queued, 12 complete</span>
+    <span class="ln"><b class="tag">tester</b>   <b class="warn">finding:</b> session cookie has no SameSite attribute</span>
+    <span class="ln"><b class="tag">avatar</b>   briefing recorded for the security lead</span>
+    <span class="ln"><b class="tag">approve</b>  <b class="ok">waiting on you</b><i class="cur"></i></span>
+  </div>
+</section>
+
+<div class="rule" data-p="+---" aria-hidden="true"></div>
+
+<section id="access" class="access">
+  <h2>Get early access</h2>
+  <p class="lede">KIF is new and we are letting teams in a few at a time. Tell us what you want an agent to do.</p>
+  <div class="actions"><a class="btn primary dl" href="downloads/KIF-Agent-Setup-0_2_4.exe" download><svg class="wi" viewBox="0 0 88 88" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M0 12.4 35.7 7.6V42H0zM40 6.9 88 0v42H40zM0 46h35.7v34.4L0 75.6zM40 46h48v42l-48-6.8z"/></svg>Download for Windows</a><a class="btn" href="mailto:hello@kif.example?subject=KIF%20Agent%20access">Request access</a></div>
+  <p class="meta">Windows version 0.2.4, 247.2 MB.</p><details class="sum"><summary>Verify the download</summary><code>SHA-256 a6cce6f22920a2183804438a787cbf57d51be6e00a27dbcf305891c8f02b5f10</code></details>
+</section>
+</main>
+
+<footer>
+  <div class="rule" data-p="-" aria-hidden="true"></div>
+  <p>KIF Agent. Only test systems you own or have written permission to assess.</p>
+</footer>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
