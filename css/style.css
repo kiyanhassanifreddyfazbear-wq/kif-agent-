@@ -42,3 +42,17 @@ section{padding:4rem 0}
 footer{padding:1rem 0 3rem}footer p{color:var(--dim);font-size:.8rem;margin-top:1.2rem}
 @media(max-width:820px){.hero{grid-template-columns:1fr;gap:1rem}.grid{grid-template-columns:1fr}.nav nav{gap:1rem;font-size:.85rem}.nav img{height:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cur{animation:none}}
+.meta{color:var(--dim);font-size:.8rem;margin-top:1.1rem}
+.sum{margin-top:.4rem;color:var(--dim);font-size:.78rem;max-width:64ch}
+.sum summary{cursor:pointer;width:max-content}.sum summary:hover{color:var(--bone)}
+.sum code{display:block;margin-top:.5rem;color:var(--cyan);word-break:break-all;user-select:all}
+.actions{align-items:center}
+.dl-btn{display:inline-flex;align-items:center;gap:.9rem;padding:.8rem 1.4rem .8rem 1.1rem;background:var(--violet);color:var(--ink);text-decoration:none;border:1px solid var(--violet);box-shadow:4px 4px 0 var(--line);transition:transform .12s,box-shadow .12s,background .12s}
+.dl-btn:hover{background:#A094FF;transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--cyan)}
+.dl-btn:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--cyan)}
+.dl-btn .wi{width:26px;height:26px;flex:none}
+.dl-t{display:flex;flex-direction:column;line-height:1.3;text-align:left}
+.dl-t b{font-size:1rem;font-weight:800}
+.dl-t small{font-size:.76rem;opacity:.85}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.dl-btn{transition:none}}
